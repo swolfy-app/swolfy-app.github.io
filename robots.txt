@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://swolfy-app.github.io/sitemap.xml
